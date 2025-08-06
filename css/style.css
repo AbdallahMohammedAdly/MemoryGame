@@ -1,0 +1,23 @@
+@import "./bootstrap.min.css";
+@import "tailwindcss";
+
+
+.card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 250px;
+    height: 250px;
+    overflow: hidden;
+}
+.flipped{
+    transform: rotateY(90deg);
+    transition: all 1s ease-in-out;
+}
+.layer {
+    cursor: pointer;
+  }
+  .card img {
+    height: 150px;
+    object-fit: cover;
+  }

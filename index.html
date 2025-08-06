@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Market </title>
+    <!-- <link rel="stylesheet" href="css/bootstrap.min.css"> -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- npx @tailwindcss/cli -i ./css/style.css -o ./css/output.css --watch -->
+    <link rel="stylesheet" href="css/output.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <!-- <div class="d-flex p-5 m-auto w-00">
+           
+    <i class="fab fa-facebook px-3 py-1.5 bg-[#1877F2] hover:text-white  text-white rounded-2   hover:scale-[1.5] transition-all duration-[.6s] m-2"></i>
+    <i class="fab fa-instagram px-3 py-1.5 bg-[#f5500f] hover:text-white  text-white rounded-2  hover:scale-[1.5] transition-all duration-[.6s]   m-2"></i>
+    <i class="fab fa-tiktok px-3 py-1.5 bg-[#000000] hover:text-white  text-white rounded-2  hover:scale-[1.5] transition-all duration-[.6s]  m-2"></i>
+    <i class="fab fa-github px-3 py-1.5 bg-[#000000] hover:text-white  text-white rounded-2  hover:scale-[1.5] transition-all duration-[.6s] m-2"></i>
+    <i class="fab fa-snapchat px-3 py-1.5 bg-[#f0db21] hover:text-white  text-white rounded-2  hover:scale-[1.5] transition-all duration-[.6s] m-2"></i>
+    <i class="fab fa-linkedin px-3 py-1.5 bg-[#1877F2] hover:text-white  text-white rounded-2  hover:scale-[1.5] transition-all duration-[.6s] m-2"></i>
+    <i class="fab fa-x-twitter px-3 py-1.5 bg-[#000000] hover:text-white  text-white rounded-2  hover:scale-[1.5] transition-all duration-[.6s] m-2"></i>
+    <i class="fab fa-discord px-3 py-1.5 bg-[#1877F2] hover:text-white  text-white rounded-2  hover:scale-[1.5] transition-all duration-[.6s] m-2"></i>
+    <i class="fab fa-reddit px-3 py-1.5 bg-[#ce4c10] hover:text-white  text-white rounded-2  hover:scale-[1.5] transition-all duration-[.6s]  m-2"></i>
+    <i class="fab fa-twitch px-3 py-1.5 bg-[#6441a5] hover:text-white  text-white rounded-2  hover:scale-[1.5] transition-all duration-[.6s]  m-2"></i>
+    <i class="fab fa-google px-3 py-1.5 bg-[#000000] hover:text-white  text-white rounded-2  hover:scale-[1.5] transition-all duration-[.6s]  m-2"></i>
+    <i class="fab fa-yahoo px-3 py-1.5 bg-[#6441a5] hover:text-white  text-white rounded-2  hover:scale-[1.5] transition-all duration-[.6s]  m-2"></i>
+    <i class="fab fa-amazon px-3 py-1.5 bg-[#ff7011] hover:text-white  text-white rounded-2  hover:scale-[1.5] transition-all duration-[.6s]  m-2"></i>
+    <i class="fab fa-apple px-3 py-1.5 bg-[#575656] hover:text-white  text-white rounded-2  hover:scale-[1.5] transition-all duration-[.6s]  m-2"></i>
+    <i class="fab fa-microsoft px-3 py-1.5   hover:bg-sky-600 hover:text-white  text-sky-300 rounded-2   hover:scale-[1.5] transition-all duration-[.6s] m-2"></i>
+    </div> -->
+    <!-- <div class="container p-5">
+        <div class="d-flex">
+            <div class="col-4 offset-4">
+                <div>
+                    <button class="btn btn-info " onclick="start()"> start </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid p-5">
+        <div class="row  g-3">
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2"  >
+                    <figure>
+                        <img  class="w-100" src="images/pic (1).jpg" alt="Logo" class="logo">
+                    </figure>
+                    
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (1).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative  card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (2).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (2).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (3).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (3).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (4).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (4).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (6).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (6).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (7).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (7).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (8).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (8).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (9).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (9).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic(15).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic(15).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic(16).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic(16).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic.jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic.jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic2.jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic2.jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic4.webp" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic4.webp" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic3.jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic3.jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic5.png" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic5.png" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (12).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (12).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (13).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (13).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (14).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (14).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (10).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (10).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (11).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (11).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (5).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-2">
+                <div class="position-relative card p-2 shadow-lg rounded-2" > 
+                    <figure>
+                        <img  class="w-100" src="images/pic (5).jpg" alt="Logo" class="logo">
+                    </figure>
+                    <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger">
+                    
+                        
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+     -->
+     <div class="container p-5 text-center">
+        <button class="btn btn-info" onclick="start()">Start</button>
+      </div>
+      
+      <div class="container-fluid p-5">
+        <div class="row g-3" id="cards-container">
+          <!-- Cards will be generated here -->
+        </div>
+      </div>
+      
+      <!-- <script>
+        const imagePaths = [
+          "images/pic (1).jpg",
+          "images/pic (2).jpg",
+          "images/pic (3).jpg",
+          "images/pic (4).jpg",
+          "images/pic (5).jpg",
+          "images/pic (6).jpg",
+          "images/pic (7).jpg",
+          "images/pic (8).jpg",
+          "images/pic (9).jpg",
+          "images/pic (10).jpg",
+          "images/pic (11).jpg",
+          "images/pic (12).jpg",
+          "images/pic (13).jpg",
+          "images/pic (14).jpg",
+          "images/pic(15).jpg",
+          "images/pic(16).jpg",
+          "images/pic.jpg",
+          "images/pic2.jpg",
+          "images/pic3.jpg",
+          "images/pic4.webp",
+          "images/pic5.png"
+        ];
+      
+        function start() {
+          const container = document.getElementById("cards-container");
+          container.innerHTML = ""; // Clear previous cards
+      
+          // كل صورة مرتين = pairs
+          const fullDeck = [...imagePaths, ...imagePaths];
+        console.log(fullDeck);
+      
+          // Shuffle
+      
+            
+          for (let i = fullDeck.length - 1; i > 0; i--) {
+
+            const j = Math.floor(Math.random() * (i + 1));
+            
+            [fullDeck[i], fullDeck[j]] = [fullDeck[j], fullDeck[i]];
+          }
+      
+          // Generate HTML
+          fullDeck.forEach(src => {
+            const card = document.createElement("div");
+            card.className = "col-2";
+            card.innerHTML = `
+              <div class="position-relative card p-2 shadow-lg rounded-2">
+                <figure><img class="w-100" src="${src}" alt="Logo"></figure>
+                <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger"></div>
+              </div>`;
+            container.appendChild(card);
+          });
+        }
+      
+        function clickedcard(layer) {
+
+        
+          layer.style.display = "none"; 
+
+
+        }
+      </script> -->
+      
+     <script>
+        const imagePaths = [
+          "images/pic (1).jpg", "images/pic (2).jpg", "images/pic (3).jpg", "images/pic (4).jpg",
+           "images/pic (5).jpg", "images/pic (6).jpg", "images/pic (7).jpg", "images/pic (8).jpg",
+        //   "images/pic (9).jpg", "images/pic (10).jpg", "images/pic (11).jpg", "images/pic (12).jpg",
+        //   "images/pic (13).jpg", "images/pic (14).jpg", "images/pic(15).jpg", "images/pic(16).jpg",
+        //   "images/pic.jpg", "images/pic2.jpg", "images/pic3.jpg", "images/pic4.webp", "images/pic5.png"
+        ];
+        let score = 0;
+        let selectedCards = [];
+        let canClick = false;
+      
+        function start() {
+          const container = document.getElementById("cards-container");
+          container.innerHTML = "";
+      
+          const fullDeck = [...imagePaths, ...imagePaths];
+          shuffleArray(fullDeck);
+      
+          // Generate cards
+          fullDeck.forEach(src => {
+            const card = document.createElement("div");
+            card.className = "col-2";
+            card.innerHTML = `
+              <div class="position-relative card p-2 shadow-lg rounded-2">
+                <figure><img class="w-100" src="${src}" alt="Logo"></figure>
+                <div onclick="clickedcard(this)" class="layer position-absolute top-0 start-0 end-0 bottom-0 bg-danger"></div>
+              </div>`;
+            container.appendChild(card);
+          });
+      
+          // Show all cards for 1 second
+          const layers = document.querySelectorAll(".layer");
+          layers.forEach(layer => layer.style.display = "none");
+          canClick = false;
+      
+          setTimeout(() => {
+            layers.forEach(layer => layer.style.display = "block");
+            canClick = true;
+          }, 1000);
+        }
+      
+        function shuffleArray(array) {
+          for (let i = array.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [array[i], array[j]] = [array[j], array[i]];
+          }
+        }
+      
+        function clickedcard(layer) {
+          if (!canClick || selectedCards.includes(layer)) return;
+      
+          layer.style.display = "none";
+          selectedCards.push(layer);
+      
+          if (selectedCards.length === 2) {
+            canClick = false;
+      
+            const [first, second] = selectedCards;
+      
+            const firstImg = first.parentElement.querySelector("img").src;
+            const secondImg = second.parentElement.querySelector("img").src;
+      
+            if (firstImg === secondImg) {
+              // Match: stay uncovered
+              selectedCards = [];
+              canClick = true;
+            } else {
+              // Not match: cover again after 1s
+              setTimeout(() => {
+                first.style.display = "block";
+                second.style.display = "block";
+                selectedCards = [];
+                canClick = true;
+              }, 1000);
+            }
+          }
+        }
+      </script>
+      
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/all.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
